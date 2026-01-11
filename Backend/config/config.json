@@ -1,0 +1,26 @@
+{
+  "test": {
+    "username": "root",
+    "password": "Rifqy2004_",
+    "database": "kelompok_infrareddd",
+    "host": "127.0.0.1",
+    "dialect": "mysql",
+    "port": 3309
+  },
+  "production": {
+    "username": "root",
+    "password": "Rifqy2004_",
+    "database": "kelompok_infrareddd",
+    "host": "127.0.0.1",
+    "dialect": "mysql",
+    "port": 3309
+  },
+  "development": {
+    "username": "root",
+    "password": "Rifqy2004_",
+    "database": "kelompok_infrareddd",
+    "host": "127.0.0.1",
+    "dialect": "mysql",
+    "port": 3309
+  }
+}
